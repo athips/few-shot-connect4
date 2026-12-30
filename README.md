@@ -1,7 +1,5 @@
 # Few-shot Rule Adaptation Demo
 
-เว็บเดโมหน้าเดียวสำหรับงานสัมภาษณ์แนว Board Game Variants / Few-shot Adaptation
-
 คนดูสลับกฎ Connect-4 ได้ทันที แล้วเห็นว่า AI คิดและอัปเดตสมมติฐานอย่างไร
 
 ## สิ่งที่โชว์บนหน้าจอ
